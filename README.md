@@ -1,4 +1,5 @@
-![Spring Boot](https://shields.io)
+<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/spring_boot.png" alt="Spring Boot" width="40" />
+
 
 
 # Spring Boot do Zero
